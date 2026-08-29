@@ -3,7 +3,7 @@ import { int64 } from "./int64.js";
 import {
     releaseFakeCell, fakeCellReleased,
     carrierHeaderCopy, carrierHomeVector, CORE_INSTANCE
-} from "./core.js?v=136";
+} from "./core.js?v=202";
 
 // Re-exported so the page can prove mem.js and the page share the SAME core.js
 // instance. See the CORE_INSTANCE note in core.js.
